@@ -16,6 +16,7 @@
         <module>fastexcel-support</module>
         <module>fastexcel-test</module>
         <module>fastexcel</module>
+        <module>receipt-service</module>
     </modules>
 
 
