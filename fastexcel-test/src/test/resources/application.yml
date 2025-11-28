@@ -1,0 +1,46 @@
+receipt:
+  tables:
+    payout:
+      name: payout_receipts
+      columns:
+        source-id: payout_id
+        merchant-id: merchant_id
+        merchant-name: merchant_name
+        order-id: payout_order_id
+        statement-id: payout_statement_id
+        amount: payout_amount
+        currency: payout_currency
+        completed-at: payout_completed_at
+    collection-agreement:
+      name: collection_agreement_receipts
+      columns:
+        source-id: agreement_id
+        merchant-id: merchant_id
+        merchant-name: merchant_name
+        order-id: agreement_order_id
+        statement-id: agreement_statement_id
+        amount: agreement_amount
+        currency: agreement_currency
+        completed-at: agreement_completed_at
+    collection-payment:
+      name: collection_payment_receipts
+      columns:
+        source-id: payment_id
+        merchant-id: merchant_id
+        merchant-name: merchant_name
+        order-id: payment_order_id
+        statement-id: payment_statement_id
+        amount: payment_amount
+        currency: payment_currency
+        completed-at: payment_completed_at
+    collection-quick:
+      name: collection_quick_receipts
+      columns:
+        source-id: quick_id
+        merchant-id: merchant_id
+        merchant-name: merchant_name
+        order-id: quick_order_id
+        statement-id: quick_statement_id
+        amount: quick_amount
+        currency: quick_currency
+        completed-at: quick_completed_at
