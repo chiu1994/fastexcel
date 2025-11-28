@@ -1,0 +1,8 @@
+receipt:
+  storage:
+    root: ${java.io.tmpdir}/receipt-service
+  async:
+    core-pool-size: 4
+    max-pool-size: 16
+    queue-capacity: 100
+    keep-alive-seconds: 60
