@@ -1,0 +1,35 @@
+spring:
+  config:
+    activate:
+      on-profile: test
+  datasource:
+    driver-class-name: org.h2.Driver
+    url: jdbc:h2:mem:receipt_test_db;MODE=MySQL;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    username: sa
+    password:
+    hikari:
+      maximum-pool-size: 4
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: none
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+        jdbc:
+          time_zone: UTC
+    show-sql: false
+  flyway:
+    enabled: true
+    clean-disabled: true
+  task:
+    execution:
+      thread-name-prefix: receipt-async-
+      pool:
+        core-size: ${RECEIPT_ASYNC_CORE_POOL_SIZE:2}
+        max-size: ${RECEIPT_ASYNC_MAX_POOL_SIZE:4}
+        queue-capacity: ${RECEIPT_ASYNC_QUEUE_CAPACITY:50}
+receipt:
+  storage:
+    root: ${RECEIPT_STORAGE_ROOT:./build/receipt-artifacts}
